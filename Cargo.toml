@@ -1,0 +1,38 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+[workspace]
+members = ["crates/alphawinnow"]
+resolver = "3"
+
+[workspace.package]
+version = "0.3.6"
+edition = "2024"
+rust-version = "1.92"
+license = "MIT"
+repository = "https://github.com/eslazarev/alphawinnow"
+homepage = "https://github.com/eslazarev/alphawinnow"
+
+[workspace.dependencies]
+anyhow = "1"
+arrow-array = "60.2"
+chrono = { version = "0.4", default-features = false, features = ["std"] }
+clap = { version = "4", features = ["derive"] }
+# Parquet 60.2 fixes RUSTSEC-2026-0595 and retains the patched zstd 0.14 line.
+parquet = { version = "60.2", default-features = false, features = ["arrow", "zstd"] }
+rayon = "1"
+rand = "0.9"
+rand_chacha = "0.9"
+serde = { version = "1", features = ["derive"] }
+# Preserve finite f64 bits through JSON checkpoints and external outcomes.
+# 1.0.157 fixes RUSTSEC-2026-0649, RUSTSEC-2026-0650 and RUSTSEC-2026-0659.
+serde_json = { version = "1.0.157", features = ["float_roundtrip"] }
+sha2 = "0.10"
+thiserror = "2"
+tempfile = "3"
+proptest = "1"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+all = "warn"
+pedantic = "warn"

@@ -1,0 +1,21 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+/target/
+/dist/
+/tools/radiate-selection-benchmark/target/
+*.profraw
+*.profdata
+**/*.rs.bk
+*.pdb
+**/mutants.out*/
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
+/benchmarks/results/
+/benchmarks/data/
+/benchmarks/logs/
+# Local research workspaces are not part of the public library release.
+# Keep their files on disk; publish selected synthetic fixtures separately.
+/alphagen-rs/
+/benchmarks/
