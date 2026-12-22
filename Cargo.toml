@@ -19,7 +19,7 @@ clap = { version = "4", features = ["derive"] }
 # Parquet 60.2 fixes RUSTSEC-2026-0595 and retains the patched zstd 0.14 line.
 parquet = { version = "60.2", default-features = false, features = ["arrow", "zstd"] }
 rayon = "1"
-rand = "0.9"
+rand = "0.10"
 rand_chacha = "0.9"
 serde = { version = "1", features = ["derive"] }
 # Preserve finite f64 bits through JSON checkpoints and external outcomes.
