@@ -20,7 +20,7 @@ clap = { version = "4", features = ["derive"] }
 parquet = { version = "60.2", default-features = false, features = ["arrow", "zstd"] }
 rayon = "1"
 rand = "0.9"
-rand_chacha = "0.9"
+rand_chacha = "0.10"
 serde = { version = "1", features = ["derive"] }
 # Preserve finite f64 bits through JSON checkpoints and external outcomes.
 # 1.0.157 fixes RUSTSEC-2026-0649, RUSTSEC-2026-0650 and RUSTSEC-2026-0659.
